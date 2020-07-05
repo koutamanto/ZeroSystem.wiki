@@ -20,7 +20,7 @@ Flaskのtemplateを使いページに埋め込む
 
 ### 時計
 Javascript(VueなりjQueryなり好きなもので)  
-デジタル時計で現在時刻を表示する
+**デジタル時計**で現在時刻を表示する
 
 ### Youtube検索
 データはPython 表示はJavascript(VueなりjQueryなり好きなもので)  
